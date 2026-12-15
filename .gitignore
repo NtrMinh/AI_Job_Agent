@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+
+# Personal documents
+*.pdf
+*.docx
+*.doc
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Generated files
+output/*
+!output/.gitkeep
+
+# Local database
+database/*.db
+database/*.sqlite3
+
+# IDE
+.vscode/
