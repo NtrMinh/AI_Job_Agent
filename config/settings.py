@@ -4,25 +4,20 @@ COUNTRY = "Netherlands"
 
 LANGUAGE = "English"
 
-EMPLOYMENT_TYPE = ["Full-time"]
+EMPLOYMENT_TYPE = [
+    "Full-time"
+]
 
 MIN_EXPERIENCE_YEARS = 0
 MAX_EXPERIENCE_YEARS = 3
 
 JOB_TITLES = [
-    "Data",
     "Data Scientist",
-    "Data Engineer",
-    "Junior Data Scientist",
-    "Graduate Data Scientist",
     "Data Analyst",
-    "Junior Data Analyst",
-    "BI Analyst",
-    "Business Intelligence Analyst",
+    "Data Engineer",
     "Analytics Engineer",
-    "Junior Data Engineer",
-    "Graduate Data Engineer",
-    "Graduate Data Analyst",
+    "Business Intelligence Analyst",
+    "BI Analyst",
     "AI Engineer",
     "Machine Learning Engineer",
     "Quantitative Analyst",

@@ -1,50 +1,83 @@
 
-from app.job_search.career_page_discovery import find_company_website
-from app.job_search.career_page_parser import find_career_pages
-from app.job_search.platform_detector import detect_platforms
+import requests
+import time
 
+API_URL = "https://api.yubhub.co/search"
 
-def discover_company_career_info(company_name: str) -> dict:
-    """
-    Discover a company's official website, career pages,
-    and recruitment platforms.
-    """
+keywords = [
+    "Data Scientist",
+    "Data Analyst",
+    "Data Engineer",
+    "Analytics",
+    "Business Intelligence",
+    "Machine Learning",
+    "AI Engineer",
+]
 
-    website = find_company_website(company_name)
+cities = [
+    "Amsterdam",
+    "Eindhoven",
+    "Rotterdam",
+    "Utrecht",
+    "The Hague",
+]
 
-    if not website:
-        return {
-            "company_name": company_name,
-            "website": None,
-            "career_pages": [],
-            "platforms": {},
-        }
+def search_jobs(keyword, city):
+    try:
+        response = requests.get(
+            API_URL,
+            params={
+                "q": keyword,
+                "city": city,
+                "page": 1,
+                "perPage": 10,
+            },
+            timeout=(10, 60),
+        )
 
-    career_pages = find_career_pages(website)
-    platforms = detect_platforms(career_pages)
+        response.raise_for_status()
+        data = response.json().get("data", {})
 
-    return {
-        "company_name": company_name,
-        "website": website,
-        "career_pages": career_pages,
-        "platforms": platforms,
-    }
+        return data.get("count", 0)
+
+    except requests.exceptions.RequestException as error:
+        print(f"  {keyword}: Request failed - {error}")
+        return None
+
+    except ValueError:
+        print(f"  {keyword}: Invalid JSON response")
+        return None
 
 
 def main():
-    companies = [
-        "Airwallex",
-        "OpenAI",
-        "Keylane",
-    ]
+    print("Testing YubHub job search")
+    print("=" * 50)
 
-    for company_name in companies:
-        result = discover_company_career_info(company_name)
+    for city in cities:
+        print(f"\n{city}")
 
-        print(f"\nCompany: {result['company_name']}")
-        print(f"Website: {result['website']}")
-        print(f"Career pages: {result['career_pages']}")
-        print(f"Platforms: {result['platforms']}")
+        total = 0
+        successful_requests = 0
+
+        for keyword in keywords:
+            count = search_jobs(keyword, city)
+
+            if count is not None:
+                total += count
+                successful_requests += 1
+                print(f"  {keyword}: {count}")
+
+            # Short pause between requests
+            time.sleep(1)
+
+        print(f"  Total reported results: {total}")
+        print(
+            f"  Successful requests: "
+            f"{successful_requests}/{len(keywords)}"
+        )
+
+    print("\n" + "=" * 50)
+    print("YubHub test completed.")
 
 
 if __name__ == "__main__":
