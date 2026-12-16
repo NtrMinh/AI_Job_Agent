@@ -1,0 +1,94 @@
+{
+    "about": "I am a Data Science graduate with hands-on experience in SQL, Python, financial data analysis, and business intelligence. I have worked with operational and financial data, developed predictive models, and built dashboards to support business decisions. I am interested in using data engineering and analytics to solve practical business problems and build useful, reliable data solutions.",
+    "education": [
+        {
+            "institution": "Eindhoven University of Technology",
+            "location": "Eindhoven, Netherlands",
+            "degree": "Bachelor of Data Science.",
+            "duration": "08/2023 - 08/2026",
+            "coursework": [
+                "Data Mining",
+                "Machine Learning",
+                "Statistical Methods",
+                "Databases",
+                "Linear Optimization",
+                "Data",
+                "Management"
+            ]
+        }
+    ],
+    "experience": [
+        {
+            "company": "Frencken Mechatronics Europe",
+            "location": "Eindhoven, Netherlands",
+            "position": "Data Science Intern — Production Capacity Planning",
+            "duration": "02/2026 – 07/2026",
+            "responsibilities": [
+                "Analysed and transformed operational, financial, and capacity data using SQL and Oracle within the Glovia ERP system to support business analysis and modelling.",
+                "Developed Python-based predictive models for production capacity risk, achieving 92% accuracy through 5-fold cross-validation, and built Power BI dashboards to monitor KPIs and communicate business insights."
+            ]
+        }
+    ],
+    "research": [
+        {
+            "title": "Research on Applying Bayesian Neural Network to Evaluate the Influence of Specialized Mini Projects on Final Performance of Engineering Students: A Case Study",
+            "location": "Hanoi, Vietnam",
+            "role": "First Author",
+            "duration": "12/2021 – 07/2022",
+            "responsibilities": [
+                "Published research in the Vietnam Journal of Science, Technology, and Engineering, applying statistical modelling, Bayesian neural networks, and predictive modelling to analyse factors influencing final-year project outcomes and CGPA.",
+                "Built a PyQt-based analytical application to deploy the predictive model and support interactive exploration of model results for educators."
+            ]
+        }
+    ],
+    "projects": [
+        {
+            "title": "SHAP-Weighted Counterfactual Explanations for Loan Approval",
+            "location": "Eindhoven, Netherlands",
+            "role": "Bachelor’s Thesis",
+            "duration": "02/2026 – 07/2026",
+            "description": [
+                "Analysed approximately 45,000 financial loan applications and developed a Python analytical pipeline combining machine learning, SHAP feature importance, and statistical analysis to improve the explainability of automated loan approval decisions.",
+                "Improved explainability alignment from 0.34 to 0.49 using Spearman rank correlation."
+            ]
+        },
+        {
+            "title": "United Kingdom, London Police Demand Forecasting and Resource Allocation",
+            "location": "Eindhoven, Netherlands",
+            "role": "Technical lead, Product Developer",
+            "duration": "04/2025 – 07/2025",
+            "description": [
+                "Built a data processing and predictive modelling pipeline for crime-demand forecasting and resource allocation, improving F1-score by 12% using a cross-validated Random Forest model; applied data cleaning, transformation, feature engineering, clustering, and seasonal analysis.",
+                "Developed interactive dashboards and visualisations to communicate analytical results and support actionable resource allocation decisions"
+            ]
+        }
+    ],
+    "skills": {
+        "programming_and_database": [
+            "Python",
+            "SQL",
+            "R",
+            "MATLAB",
+            "Git",
+            "PyQt"
+        ],
+        "data_and_analytics": [
+            "Data Preparation",
+            "Data Transformation",
+            "Predictive Modelling",
+            "Business Analytics",
+            "Oracle"
+        ],
+        "visualization": [
+            "Power BI",
+            "Data Visualization",
+            "PyQt",
+            "Reporting",
+            "Communication"
+        ],
+        "languages": [
+            "English — Professional Proficiency",
+            "Vietnamese — Native"
+        ]
+    }
+}
